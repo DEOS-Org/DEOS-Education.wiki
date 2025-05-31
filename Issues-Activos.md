@@ -1,18 +1,9 @@
 # Issues Activos
 
-## #2: Instalar esqueleto básico del proyecto
-**Creado:** 2025-05-31T01:21:50+00:00
+## #3: Instalar esqueleto básico del proyecto
+**Creado:** 2025-05-31T01:31:18+00:00
 
-**Milestone:** General
-
-**Labels:** enhancement
-
-✅ Reorganizamos la estructura de carpetas: movimos docker-compose.yml a la raíz y unificamos los volúmenes.
-✅ Creamos un .env global para centralizar las credenciales y variables necesarias para Docker y el backend.
-✅ Preparamos la base de Docker Compose con todos los servicios (MariaDB, Adminer, Node-RED, Mosquitto, Caddy, backend).
-✅ Verificamos y corregimos las rutas de los volúmenes para que Docker no rompa la ejecución.
-✅ Configuramos Node-RED para trabajar detrás de Caddy y definimos la ruta base /nodered.
-✅ Generamos los hashes bcrypt para las contraseñas de los usuarios de Node-RED y actualizamos settings.js.
+Sin descripción
 
 ---
 
