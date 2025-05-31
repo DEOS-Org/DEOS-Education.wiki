@@ -1,5 +1,25 @@
 # Issues Cerrados
 
+## #4: Instalar esqueleto básico del proyecto
+**Creado:** 2025-05-31T01:33:11+00:00
+**Cerrado:** 2025-05-31T01:33:39+00:00
+
+**Milestone:** General
+
+**Labels:** enhancement
+
+Sin descripción
+
+---
+
+## #3: Instalar esqueleto básico del proyecto
+**Creado:** 2025-05-31T01:31:18+00:00
+**Cerrado:** 2025-05-31T01:32:03+00:00
+
+Sin descripción
+
+---
+
 ## #2: Instalar esqueleto básico del proyecto
 **Creado:** 2025-05-31T01:21:50+00:00
 **Cerrado:** 2025-05-31T01:31:05+00:00
