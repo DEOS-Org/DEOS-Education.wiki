@@ -1,5 +1,19 @@
 # Issues Cerrados
 
+## #5: Implementacion login backend, cambios y llenado base de datos
+**Creado:** 2025-06-02T15:29:20+00:00
+**Cerrado:** 2025-06-02T15:30:20+00:00
+
+**Milestone:** Backend
+
+**Labels:** enhancement
+
+https://dbdiagram.io/d/683d9bc461dc3bf08d22def1
+<img width="982" alt="image" src="https://github.com/user-attachments/assets/252e3c30-bc2e-4d57-817a-ba00de37a267" />
+
+
+---
+
 ## #4: Instalar esqueleto básico del proyecto
 **Creado:** 2025-05-31T01:33:11+00:00
 **Cerrado:** 2025-05-31T01:33:39+00:00
