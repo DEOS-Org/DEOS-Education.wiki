@@ -1,5 +1,29 @@
 # Issues Cerrados
 
+## #14: algo?????
+**Creado:** 2025-06-03T21:16:55+00:00
+**Cerrado:** 2025-06-03T21:17:01+00:00
+
+**Milestone:** Backend
+
+**Labels:** enhancement
+
+Sin descripción
+
+---
+
+## #13: No se algo del back
+**Creado:** 2025-06-03T21:15:43+00:00
+**Cerrado:** 2025-06-03T21:16:38+00:00
+
+**Milestone:** Backend
+
+**Labels:** enhancement
+
+Sin descripción
+
+---
+
 ## #12: arregar csosas de .env
 **Creado:** 2025-06-03T20:08:36+00:00
 **Cerrado:** 2025-06-03T20:08:51+00:00
