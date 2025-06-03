@@ -4,6 +4,10 @@
 **Creado:** 2025-06-03T14:33:42+00:00
 **Cerrado:** 2025-06-03T14:33:52+00:00
 
+**Milestone:** Backend
+
+**Labels:** enhancement
+
 
 ⸻
 
