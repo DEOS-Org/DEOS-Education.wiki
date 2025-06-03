@@ -1,5 +1,17 @@
 # Issues Cerrados
 
+## #11: arreglar back
+**Creado:** 2025-06-03T20:07:31+00:00
+**Cerrado:** 2025-06-03T20:08:17+00:00
+
+**Milestone:** Backend
+
+**Labels:** bug
+
+Sin descripción
+
+---
+
 ## #9: Instalr dependencias
 **Creado:** 2025-06-03T19:16:53+00:00
 **Cerrado:** 2025-06-03T19:17:36+00:00
