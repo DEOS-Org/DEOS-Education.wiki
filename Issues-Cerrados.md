@@ -1,5 +1,17 @@
 # Issues Cerrados
 
+## #9: Instalr dependencias
+**Creado:** 2025-06-03T19:16:53+00:00
+**Cerrado:** 2025-06-03T19:17:36+00:00
+
+**Milestone:** Backend
+
+**Labels:** bug
+
+Sin descripción
+
+---
+
 ## #8: Instalar dependencias
 **Creado:** 2025-06-03T19:15:32+00:00
 **Cerrado:** 2025-06-03T19:16:38+00:00
