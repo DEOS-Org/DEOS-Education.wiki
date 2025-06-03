@@ -1,5 +1,17 @@
 # Issues Cerrados
 
+## #8: Instalar dependencias
+**Creado:** 2025-06-03T19:15:32+00:00
+**Cerrado:** 2025-06-03T19:16:38+00:00
+
+**Milestone:** Backend
+
+**Labels:** bug
+
+Sin descripción
+
+---
+
 ## #7: 6 modificacion rutas api
 **Creado:** 2025-06-03T14:33:42+00:00
 **Cerrado:** 2025-06-03T14:33:52+00:00
