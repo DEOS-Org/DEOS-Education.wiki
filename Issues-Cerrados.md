@@ -1,5 +1,92 @@
 # Issues Cerrados
 
+## #7: 6 modificacion rutas api
+**Creado:** 2025-06-03T14:33:42+00:00
+**Cerrado:** 2025-06-03T14:33:52+00:00
+
+
+⸻
+
+📑 Documentación técnica (breve y clara)
+
+🎯 Objetivo
+
+Se desarrolló la API de usuarios del backend BioFirma en Node.js con Express y Sequelize, utilizando autenticación con JWT y bcrypt para contraseñas. El objetivo es gestionar usuarios, roles y su estado de activación/desactivación, con permisos según el rol.
+
+⸻
+
+🔒 Autenticación
+	•	authController.ts: Implementa el login de usuarios con JWT.
+	•	Recibe email y contraseña, valida el usuario y devuelve un token.
+	•	authRoutes.ts: Expone el endpoint POST /api/login.
+
+⸻
+
+👥 Gestión de Usuarios
+	•	Controladores (userController.ts):
+	•	createUser: Crea un usuario con roles y contraseña hasheada.
+	•	getUsers: Lista todos los usuarios con sus roles (solo admin).
+	•	getUserById: Devuelve un usuario específico (admin o self).
+	•	updateUser: Permite editar datos de un usuario (admin o self).
+	•	activateUser / deactivateUser: Activa/desactiva usuarios (soft delete).
+	•	assignRoles: Permite asignar roles a un usuario.
+	•	Servicios (userService.ts):
+	•	Lógica de negocio para crear usuarios, verificar unicidad de email y DNI, hashear contraseñas con bcrypt (12 rondas), asignar roles, y actualizar estado (activo).
+
+⸻
+
+🔐 Roles y Permisos
+	•	Se usa el middleware authorizeRoles para restringir el acceso a endpoints solo a administradores.
+	•	El middleware authenticate valida el token JWT y anexa los roles del usuario al request.
+
+⸻
+
+🛠️ Rutas (userRoutes.ts)
+	•	Endpoints:
+	•	POST /api/usuarios: Crear usuario (solo admin).
+	•	GET /api/usuarios: Listar usuarios (solo admin).
+	•	GET /api/usuarios/:id: Ver detalle de usuario (admin o self).
+	•	PUT /api/usuarios/:id: Editar usuario (admin o self).
+	•	PATCH /api/usuarios/:id/activate: Activar usuario (solo admin).
+	•	PATCH /api/usuarios/:id/deactivate: Desactivar usuario (solo admin).
+	•	POST /api/usuarios/:id/roles: Asignar roles a usuario (solo admin).
+
+⸻
+
+🔐 Seguridad
+	•	Contraseñas almacenadas con bcrypt (12 rondas).
+	•	JWT con autorización de roles.
+	•	Middleware para proteger rutas y manejar permisos.
+
+⸻
+
+✅ Pruebas
+	•	Script test_api.sh automatiza pruebas de login, creación, listado, asignación de roles y desactivación de usuarios.
+	•	Pruebas via curl para endpoints protegidos con token JWT.
+
+⸻
+
+🔥 Notas finales
+	•	Se implementó la desactivación de usuarios en lugar de borrado físico para mantener logs y trazabilidad.
+	•	Se priorizó el control de roles y la seguridad en la gestión de usuarios y contraseñas.
+
+⸻
+
+
+---
+
+## #6: Modificacion rutas api
+**Creado:** 2025-06-03T12:58:52+00:00
+**Cerrado:** 2025-06-03T14:33:25+00:00
+
+**Milestone:** Backend
+
+**Labels:** enhancement
+
+Sin descripción
+
+---
+
 ## #5: Implementacion login backend, cambios y llenado base de datos
 **Creado:** 2025-06-02T15:29:20+00:00
 **Cerrado:** 2025-06-02T15:30:20+00:00
