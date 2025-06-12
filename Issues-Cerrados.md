@@ -1,5 +1,29 @@
 # Issues Cerrados
 
+## #16: Estructura base y mas
+**Creado:** 2025-06-12T13:23:30+00:00
+**Cerrado:** 2025-06-12T17:00:13+00:00
+
+**Milestone:** Frontend
+
+**Labels:** enhancement
+
+Sin descripción
+
+---
+
+## #15: Estructura base y mas
+**Creado:** 2025-06-11T12:20:10+00:00
+**Cerrado:** 2025-06-12T17:00:14+00:00
+
+**Milestone:** General
+
+**Labels:** enhancement
+
+Sin descripción
+
+---
+
 ## #14: algo?????
 **Creado:** 2025-06-03T21:16:55+00:00
 **Cerrado:** 2025-06-03T21:17:01+00:00
