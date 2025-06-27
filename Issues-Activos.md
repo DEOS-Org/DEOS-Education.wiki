@@ -1,5 +1,42 @@
 # Issues Activos
 
+## #22: 📊 Sistema de Reportes PDF - Exportación y Generación
+**Creado:** 2025-06-27T14:17:17+00:00
+
+## Descripción
+Implementar sistema completo de generación y exportación de reportes:
+
+### 📄 Tipos de Reportes:
+- ❌ Reporte de asistencia por estudiante
+- ❌ Reporte de asistencia por curso
+- ❌ Reporte mensual/semanal
+- ❌ Reporte de ausencias
+- ❌ Reportes personalizados por fecha
+
+### 🔧 Backend:
+- ❌ Servicio de generación PDF
+- ❌ Endpoints de descarga de reportes
+- ❌ Queries optimizadas para reportes
+- ❌ Sistema de caché para reportes frecuentes
+
+### 🎨 Frontend:
+- ❌ Interfaz de selección de reportes
+- ❌ Filtros avanzados (fecha, curso, estudiante)
+- ❌ Preview de reportes
+- ❌ Botones de descarga
+
+### 📋 Tareas específicas:
+1. Configurar librería PDF (PDFKit o similar)
+2. Crear templates de reportes
+3. Implementar endpoints de generación
+4. Desarrollar interfaz de usuario
+5. Sistema de descarga directa
+
+### ⚡ Prioridad: Media
+### ⏱️ Estimación: 3-4 horas
+
+---
+
 ## #21: ⚙️ Configuraciones Críticas - .env, SSL y Seguridad
 **Creado:** 2025-06-27T14:17:01+00:00
 
