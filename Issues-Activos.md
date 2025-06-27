@@ -1,5 +1,69 @@
 # Issues Activos
 
+## #21: ⚙️ Configuraciones Críticas - .env, SSL y Seguridad
+**Creado:** 2025-06-27T14:17:01+00:00
+
+## Descripción
+Configurar elementos críticos faltantes para que el sistema funcione correctamente:
+
+### 🔧 Archivos de Configuración:
+- ❌ Archivo .env para backend
+- ❌ .gitignore principal y por módulos
+- ❌ Configuración SSL/HTTPS
+- ❌ Variables de entorno para SMTP
+- ❌ Configuración MQTT segura
+
+### 🛡️ Seguridad:
+- ❌ Rate limiting
+- ❌ Validación de inputs
+- ❌ Sanitización XSS
+- ❌ Configuración CORS
+- ❌ Headers de seguridad
+
+### 📋 Tareas específicas:
+1. Crear archivo .env con todas las variables necesarias
+2. Configurar .gitignore apropiados
+3. Implementar SSL/HTTPS en Caddy
+4. Configurar rate limiting
+5. Implementar validaciones de seguridad
+
+### ⚡ Prioridad: CRÍTICA
+### ⏱️ Estimación: 1-2 horas
+
+---
+
+## #20: 📋 Portal Preceptor - Implementar funcionalidad completa
+**Creado:** 2025-06-27T14:16:48+00:00
+
+## Descripción
+Implementar el portal completo del preceptor para gestión de asistencia:
+
+### 🎨 Frontend:
+- ❌ Dashboard de preceptor
+- ❌ Vista de cursos asignados
+- ❌ Gestión de asistencia manual
+- ❌ Lista de estudiantes por curso
+- ❌ Reportes de asistencia
+- ❌ Alertas de ausencias
+
+### 🔧 Backend:
+- ❌ Endpoints específicos para preceptor
+- ❌ API de gestión de asistencia manual
+- ❌ Servicios de cursos asignados
+- ❌ Sistema de alertas automáticas
+
+### 📋 Tareas específicas:
+1. Crear dashboard de preceptor
+2. Implementar gestión de asistencia manual
+3. Vista de estudiantes por curso
+4. Sistema de reportes
+5. Alertas automáticas
+
+### ⚡ Prioridad: Alta
+### ⏱️ Estimación: 2-3 horas
+
+---
+
 ## #19: 👨‍👩‍👧‍👦 Portal Padre - Implementar funcionalidad completa
 **Creado:** 2025-06-27T14:16:34+00:00
 
